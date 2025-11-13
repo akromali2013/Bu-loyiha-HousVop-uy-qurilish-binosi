@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwand</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <header class="bg-[url('./images/header_bg.png')] bg-cover h-[840px]">
+        <div class="max-w-[1400px] w-full mx-auto">
+         <nav class="flex justify-between items-center py-[25px]">
+            <div class="text-white">
+                <h2 class="text-[28px]">HouseVOP</h2>
+                <p>ЖИЛОЙ КОМПЛЕКС</p>
+            </div>
+            <ul class="flex gap-12 text-gray-400">
+                <li><a href="#">О комплексе</a></li>
+                <li><a href="#">Район</a></li>
+                <li><a href="#">Каталог квартир</a></li>
+                <li><a href="#">Ипотека</a></li>
+                <li><a href="#">Контакты</a></li>
+            </ul>
+         </nav>
+         <div class="flex items-center justify-center flex-col mt-52 ">
+            <div class="flex items-center flex-col gap-20">
+                <h1 class="text-[48px] w-[556px] text-center text-[#D4C17F]">Жилой комплекс в историческом центре</h1>
+                <img src="images/mouse.png">
+            </div>
+            <div class="mt-[200px] flex gap-10">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-location-dot text-white"></i>
+                <p class="text-white">Наб. реки Фонтанки 10-15</p>
+            </div>
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-phone text-white"></i>
+               <a class="text-white" href="+998911192019">8 (812) 123-45-67</a>
+            </div>
+            </div>
+         </div>
+        </div>
+    </header>
+    <main class="w-full h-[485vh] bg-[#242B33]">
+         <div class="max-w-[1400px] w-full mx-auto">
+         <div class="flex items-center justify-center pt-30  gap-16">
+            <div class="flex flex-col items-center gap-8">
+                <img src="images/bench.png" class="w-[80px]">
+                <p class="text-white w-[193px] text-center text-[20px]">Рядом исторические парки и скверы</p>
+            </div>
+             <div class="flex flex-col items-center gap-8">
+                <img src="images/building.png" class="w-[80px]">
+                <p  class="text-white w-[193px] text-center text-[20px]">Рядом исторические парки и скверы</p>
+            </div>
+             <div class="flex flex-col items-center gap-8">
+                <img src="images/fountain.png" class="w-[80px]">
+                <p  class="text-white w-[193px] text-center text-[20px]">Рядом исторические парки и скверы</p>
+            </div>
+             <div class="flex flex-col items-center gap-8">
+                <img src="images/bicycle.png" class="w-[80px]">
+                <p  class="text-white w-[193px] text-center text-[20px]">Рядом исторические парки и скверы</p>
+            </div>
+         </div>
+         <div>
+            <h1 class="text-[36px] text-[#D4C17F] mt-20 ps-45">Наши квартиры</h1>
+            <div class="flex flex-wrap gap-22 items-center justify-center mt-20">
+                <div>
+                    <img src="images/Rectangle (11).png" alt="">
+                    <h3 class="text-[24px] text-white ml-6 -mt-20">Лофт — 3 этажа</h3>
+                </div> 
+                <div>
+                    <img src="images/Rectangle (12).png" alt="">
+                    <h3 class="text-[24px] text-white ml-6 -mt-20">Лофт — 3 этажа</h3>
+                </div>
+                <div>
+                    <img src="images/Rectangle (14).png" alt="">
+                    <h3 class="text-[24px] text-white ml-6 -mt-20">Лофт — 2 этажа</h3>
+                </div>
+                <div>
+                    <img class="w-[538px] h-[320px]" src="images/Rectangle@2x.png" alt="">
+                    <h3 class="text-[24px] text-white ml-6 -mt-20">Лофт — 2 этажа</h3>
+                </div>
+            </div>
+         </div>
+         <div class="mt-22">
+            <img src="images/Rectangle (15).png" class="-z-20 w-full h-[560px]">
+            <div class="z-50 -mt-96 flex gap-36">
+                <div class="ms-32 gap-10">
+            <h1 class="text-[#D4C17F] text-[36px]">Хотите посмотреть?</h1>
+            <p class="w-[534px] text-white mt-7">Lorem Ipsum - это текст-"рыба", часто используемый в печати и вэб-дизайне. Lorem Ipsum является стандартной "рыбой" для текстов на латинице с начала XVI века. В то время некий безымянный печатник создал большую коллекцию размеров и форм шрифтов, используя Lorem Ipsum для распечатки образцов. </p>
+            </div>
+            <div class="w-[540px] h-[135px] flex flex-wrap gap-7 mt-17">
+                <button class="w-[255px] h-[50px] text-white text-[16px] border bg-[#BEBEBE]">Ваше имя</button>
+                <button class="w-[255px] h-[50px] text-white text-[16px] border bg-[#BEBEBE]" >Ваш телефон</button>
+                <p class="text-[13px] text-white text-center">*Мы никому не передаем ваши данные. <br> И не сохраняем ваш номер в базу.</p>
+                <button class="w-[255px] h-[50px] text-white text-[16px] border bg-[#D4C17F] ms-3.5">Посмотреть район</button>
+            </div>
+         </div>
+         </div>
+         <div class="flex items-center justify-center mt-48">
+            <img src="images/Rectangle 2 (2).png" class="-ms-80">
+            <img src="images/Vector (13).png" class="-ms-96">
+         </div>
+         <div class="flex items-center mt-48 gap-20 flex-col">
+            <h1 class="text-[#D4C17F] text-[36px] -ms-[860px]">Район на карте</h1>
+            <div class="w-[1110px] h-[358px] bg-[#626262]"></div>
+         </div>
+         <div class="w-[1115px] h-[136px] flex flex-col mt-40 ms-36">
+            <h1 class="text-[#D4C17F] text-[36px] ">Есть вопросы?</h1>
+               <div class="flex gap-7 mt-10">
+                 <p class="text-[13px] text-white text-center">*Мы никому не передаем ваши данные. <br> И не сохраняем ваш номер в базу.</p>
+                <button class="w-[255px] h-[50px] text-white text-[16px] border bg-[#BEBEBE]">Ваше имя</button>
+                <button class="w-[255px] h-[50px] text-white text-[16px] border bg-[#BEBEBE]" >Ваш телефон</button>
+                <button class="w-[255px] h-[50px] text-white text-[16px] border bg-[#D4C17F]">Посмотреть район</button>
+                </div>
+         </div>
+          </div>
+    </main>
+    <footer class="w-full h-[272px] bg-[#2D343C] ">
+         <div class="max-w-[1400px] w-full mx-auto">
+            <div class="flex justify-center gap-40 pt-20 text-[#FFFFFF]">
+         <div>
+            <h1>HouseVOP</h1>
+            <p>ЖИЛОЙ КОМПЛЕКС</p>
+         </div>
+            <ul class="leading-7">
+            <li>О комплексе</li>
+            <li>Район</li>
+            <li>Каталог квартир</li>
+            <li>Ипотека</li>
+            <li>Контакты</li>
+            </ul>
+             <ul class="leading-7">
+            <li>О комплексе</li>
+            <li>Район</li>
+            <li>Каталог квартир</li>
+            <li>Ипотека</li>
+            <li>Контакты</li>
+            </ul>
+            <div>
+                <ul class="leading-7">
+                    <li>Адрес: Наб. реки Фонтанки 10-15</li>
+                    <a href="">Телефон: 8 (812) 123-45-67</a>
+                    <li>Отдел продаж: 10:00 - 20:00</li>
+                    <li>E-mail: <span class="text-[#D4C17F]">vip@housevip.ru</span></li>
+                    <div class="flex gap-3">
+                        <a class="text-white text-[28px]" href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i></a>
+                        <a class="text-white text-[28px]" href="https://vk.com/"><i class="fa-brands fa-vk"></i></a>
+                        <a class="text-white text-[28px]" href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+                        <a class="text-white text-[28px]" href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </ul>
+            </div>
+            </div>
+         </div>
+    </footer>
+</body>
+</html>
